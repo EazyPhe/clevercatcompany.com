@@ -8,7 +8,7 @@
 
 ## Build and verification
 
-- Install dependencies with `npm install`.
+- Use Node.js 22 and `npm ci` for normal setup, CI and candidate reviews. Use `npm install` when intentionally changing a dependency and review the lockfile diff.
 - Run `npm run check` and `npm run build` before committing.
 - Use `npm run dev` for local development and `npm run preview` for production-like review.
 - Review the home page at desktop, tablet, and mobile widths; verify every internal link, the mobile menu, and the contact email fallback.

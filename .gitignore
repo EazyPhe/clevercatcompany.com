@@ -21,6 +21,7 @@ dist/
 build/
 .astro/
 .playwright-cli/
+docs/review/w1-runs/
 
 # Local environment and secret-bearing files
 .env

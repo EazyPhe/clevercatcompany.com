@@ -23,6 +23,8 @@ npm run preview
 
 Check the home, work, project, contact, and 404 pages at desktop, tablet, and mobile sizes. Exercise category filters and the native mobile menu; verify internal links and the email destination. Build output lives in dist/.
 
+Follow the [built-site review runbook](docs/cloud-development.md) to reproduce the locked setup and generate a browser report, screenshots and artifact hashes.
+
 ## Edit the portfolio
 
 - src/data/site.ts contains the public mission, contact address, disciplines, process, and typed project records.
